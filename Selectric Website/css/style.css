@@ -1,0 +1,136 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+main {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin: 0;
+}
+
+@font-face{
+    font-family: "Typewriter";
+    src: url("../fonts/Albertsthal\ Typewriter.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "mini subs";
+    src: url("../fonts/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "mini subs italic";
+    src: url("../fonts/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "Titles";
+    src: url("../fonts/TT\ Ramillas\ Trial\ Medium.ttf") format("truetype");
+}
+
+@font-face{
+    font-family: "Titles Italic";
+    src: url("../fonts/TT\ Ramillas\ Trial\ Light.ttf") format("truetype");
+}
+header{
+    height: 90px;
+    padding: 5px 5%;
+    background-color: #f4f4f4;
+    position: sticky;
+    top: 0;                   
+    z-index: 1000;
+}
+
+header > div {
+    width: auto;
+    height: 90px;
+    padding-top: 10px;
+    float: left;
+}
+
+header > div > a > img{
+    height: 80%;
+    width: auto;
+}
+
+header > nav > menu {
+    font-family: "Titles";
+    float: right;
+    list-style: none;
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+    height:140px;
+    line-height: 100px;
+
+}
+
+header > nav > menu > li {
+    font-size: 1.2rem;
+    font-weight: -10;
+    float: left;
+    padding: 0 25px;
+    text-decoration: none;
+}
+
+
+.hero-section {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    background-color: #0f0f0f;
+    width: 100%;
+    min-height: 90vh;
+}
+
+/* TEXT ON THE LEFT */
+.hero-section .hero-text {
+    width: 50%;
+    padding-left: 5%;
+    box-sizing: border-box;
+    background-color: transparent;
+    
+
+}
+
+.hero-section h1 {
+    color: #f1e7e7;
+    font-family: "Titles Italic";
+    font-size: 6rem;
+    font-weight: normal;
+    background-color: transparent;
+
+}
+
+.hero-section h1 mark {
+    color: #f1e7e7;
+    font-family: "Titles Italic";
+    font-size: 3rem;
+    background-color: transparent;
+}
+
+
+.hero-section .hero-image {
+    padding: 0;
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-section .hero-image img {
+    padding-right: -10px;
+    width: 110%;
+    height: 110%;
+    object-fit: contain;
+    object-position: right center;
+    display: block;
+}
