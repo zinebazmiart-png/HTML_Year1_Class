@@ -38,7 +38,7 @@ header {
     src: url("../fonts/TT\ Ramillas\ Trial\ Light.ttf") format("truetype");
 }
 header{
-    height: 90px;
+    height: 100px;
     padding: 5px 5%;
     background-color: #f4f4f4;
     position: sticky;
@@ -59,10 +59,12 @@ header > div > a > img{
 }
 
 header > nav > menu {
+    color: #282a29;
     font-family: "Titles";
-    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: right;
     list-style: none;
-    text-decoration: none;
     padding: 0;
     margin: 0;
     height:140px;
@@ -71,26 +73,36 @@ header > nav > menu {
 }
 
 header > nav > menu > li {
-    font-size: 1.2rem;
+    color: #282a29;
+    font-size: 1.5rem;
     font-weight: -10;
     float: left;
-    padding: 0 25px;
     text-decoration: none;
+    color: inherit;
+    padding: 0 25px;
+    padding-bottom: 4%;
+    text-decoration: none;
+}
+header > nav > menu > li > a {
+
+    text-decoration: none;
+    color: inherit;
+
 }
 
 
 .hero-section {
+    padding: 0;
+    margin: 0;
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
-    padding: 0;
-    margin: 0;
     background-color: #0f0f0f;
     width: 100%;
-    min-height: 90vh;
+    min-height: 80vh;
+    max-height: 83vh;
 }
 
-/* TEXT ON THE LEFT */
 .hero-section .hero-text {
     width: 50%;
     padding-left: 5%;
@@ -105,20 +117,54 @@ header > nav > menu > li {
     font-family: "Titles Italic";
     font-size: 6rem;
     font-weight: normal;
+    line-height: 0.9;
     background-color: transparent;
+}
+
+/* Remove default mark styling */
+.hero-section h1 mark {
+    background-color: transparent;
+    color: #f1e7e7;
+    font-family: "Titles Italic";
+}
+
+/* We're */
+.hero-section h1 mark:nth-child(1) {
+    font-size: 6rem;
+}
+
+/* Your */
+.hero-section h1 mark:nth-child(2) {
+    font-size: 3rem;
+}
+
+/* Type */
+.hero-section h1 mark:nth-child(3) {
+    display: block;
+    font-size: 6rem;
+    margin-left: 25%;
+}
+
+
+.hero-text p {
+    color: #f1e7e7;
+    font-family: "Typewriter";
+    font-size: 1.5rem;
+    background-color: transparent;
+    text-wrap: wrap;
 
 }
 
-.hero-section h1 mark {
+.hero-text p p {
     color: #f1e7e7;
-    font-family: "Titles Italic";
-    font-size: 3rem;
+    font-family: "mini subs";
+    font-size: 1.5rem;
     background-color: transparent;
 }
 
 
 .hero-section .hero-image {
-    padding: 0;
+    padding-bottom:0;
     width: 50%;
     height: 100vh;
     display: flex;
@@ -127,10 +173,18 @@ header > nav > menu > li {
 }
 
 .hero-section .hero-image img {
-    padding-right: -10px;
-    width: 110%;
-    height: 110%;
+    padding-right: 0;
+    padding-bottom:0;
+    margin:0;
+    width: 120%;
+    height: 120%;
     object-fit: contain;
-    object-position: right center;
+    object-position: right;
     display: block;
+    transform: translate(10vmin, 8vmin);
+}
+
+
+.intro {
+    
 }
