@@ -1,3 +1,5 @@
+
+/* Padding and Margins for main page*/
 html, body {
     margin: 0;
     padding: 0;
@@ -12,6 +14,7 @@ main {
 header {
     margin: 0;
 }
+/* Setting fonts and font families*/
 
 @font-face{
     font-family: "Typewriter";
@@ -29,8 +32,6 @@ header {
 }
 
 
-
-
 @font-face{
     font-family: "Titles";
     src: url("../fonts/TT\ Ramillas\ Trial\ Medium.ttf") format("truetype");
@@ -40,24 +41,40 @@ header {
     font-family: "Titles Italic";
     src: url("../fonts/TT\ Ramillas\ Trial\ Light.ttf") format("truetype");
 }
+
+/* HEADER*/
+/* Setting color for the navigation bar, shape of it, its position and the speed of its transition*/
+
 header{
-    height: 100px;
+    height: 70px;
     padding: 5px 5%;
-    background-color: rgba(242, 242, 242, 0.98);
-    position: sticky;
-    top: 0;                   
+    width: 90%;
+    background-color: rgba(242, 242, 242, 0.95);
+    position: fixed;
+    margin:20px;
+    border-radius: 200px;
+    box-shadow: 0px 0px 25px;    top: 10px;                   
     z-index: 1000;
+
+    transform: translateY(-200%) !important;
+    transition: transform 0.5s ease;
+}
+/* .show referes to the class in JS */
+
+header.show {
+    transform: translateY(0) !important;
 }
 
 header > div {
     width: auto;
-    height: 90px;
-    padding-top: 10px;
+    align-items: center;
     float: left;
 }
 
 header > div > a > img{
-    height: 80%;
+    display: flex;
+    align-items: center;
+    height: 60px;
     width: auto;
 }
 
@@ -65,13 +82,13 @@ header > nav > menu {
     color: #282a29;
     font-family: "Titles";
     display: flex;
-    align-items: center;
+
     justify-content: right;
+    align-items: center;
     list-style: none;
+    height: 14.5vh;
     padding: 0;
     margin: 0;
-    height:140px;
-    line-height: 100px;
 
 }
 
@@ -83,7 +100,6 @@ header > nav > menu > li {
     text-decoration: none;
     color: inherit;
     padding: 0 25px;
-    padding-bottom: 3%;
     text-decoration: none;
 }
 header > nav > menu > li > a {
@@ -106,8 +122,7 @@ header > nav > menu > li > a {
     align-items: center;
     background-color: #0f0f0f;
     width: 100%;
-    min-height: 100vh;
-    max-height: 120vh;
+
 }
 
 .hero-section .hero-text {
@@ -115,7 +130,7 @@ header > nav > menu > li > a {
     padding-left: 5%;
     box-sizing: border-box;
     background-color: transparent;
-    transform: translate(-1vmin, -10vmin);
+    transform: translate(-1vmin, -5vmin);
 
 }
 
@@ -162,7 +177,7 @@ header > nav > menu > li > a {
     object-fit: contain;
     object-position: right;
     display: block;
-    transform: translate(6vmin, -3vmin);
+    transform: translate(0vmin, 7vmin);
 }
 
 .hero-section .hero-image {
@@ -178,14 +193,15 @@ header > nav > menu > li > a {
     width: 200px;
     font-size: 16px;
     font-weight: 600;
+
     color: #f1e7e7;;
     background-color: transparent;
     cursor: pointer;
     margin: 20px;
     height: 55px;
+
     text-align:center;
     border: 1px solid #f1e7e7;
-    background-size: 300% 100%;
     border-radius: 50px;
     transform: translate(18vmin, 2vmin);
 }
@@ -214,3 +230,47 @@ header > nav > menu > li > a {
 
 
 
+
+/* Shop dropdown */
+.DropDown {
+    position: relative;
+}
+
+/* Hide dropdown by default */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 120%;
+    left: 0;
+
+    min-width: 180px;
+    padding: 10px 0;
+    margin: 0;
+
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+
+    list-style: none;
+    z-index: 1001;
+}
+
+/* Dropdown links */
+.dropdown-content li a {
+    top: 10;
+    display: block;
+    padding: 13px 18px;
+    color: #0f0f0f;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Hover effect */
+.dropdown-content li a:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Display dropdown on hover or keyboard focus */
+.dropdown-content.active{
+    display: block;
+}

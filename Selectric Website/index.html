@@ -18,7 +18,7 @@
     <body>
         <header>
             <div>
-               <!--this dic contains the header's logo-->
+               <!--this div contains the header's logo-->
                 <a href="index.html">
                     <img src="./img/IBM_Logo.png" alt="Header_Logo">
                 </a>
@@ -27,10 +27,12 @@
                 <!--the nav contains the menu, which contains the tabs that will lead to different pages in the website-->
                 <menu>
                     <li class="Shop DropDown">
-                        <a href = "#" class="dropbtn"> Shop </a>
-                    <ul class="dropdown-content">
-                        <li><a href = "#" target=""> The Selectric I </a></li>
-                        <li><a href = "#" target="_blank"> The Selectric II </a></li>
+                        <a href = "#" class="dropbtn" id="shopBtn"> Shop </a>
+
+                    <ul class="dropdown-content" id="shopDropdown">
+                        <li><a href = "#" target=""> Selectri I - Model 721 </a></li>
+                        <li><a href = "#" target="_blank"> Selectric I - Model 725 </a></li>
+                        <li><a href = "#" target="_blank"> Selectric I - Composer </a></li>
                     </ul>
                     </li>
                     <li><a href = "about.html"> About Us </a></li>
@@ -54,16 +56,23 @@
                 </div>
             </section>
             <!-- The Intro section contain an introductory text about the product, and a slogan-->
-            <section class="Intro">
+            <section class="Intro-Left">
                 <div>
                     <h2> The best thing that’s happened to typing since electricity. </h2>
-                    <p> It took a completely new kind of technology to meet the demands of today’s business for more speed and production. 
-                    In meeting those demands, the new IBM SELECTRIC Typewriter offers a new way to write. 
-                    It touches - the smoothest, surest ever perfected - invites top perfomance from any typist.</p>
+                    <img src = "img/Selectric_Ball_Icon.png" alt="Selectric Ball Mechanism Piece.">
                 </div>
             </section>
+
+            <section class = "Intro-Right">
+                <div>
+                    <p> It took a completely new kind of technology to meet the demands of today’s business for more speed and production. 
+
+                        In meeting those demands, the new <mark>IBM SELECTRIC Typewriter</mark> offers a new way to write. 
+
+                        It touches - the smoothest, surest ever perfected - invites top perfomance from any typist. </p>
+                </div>
             <!--The selectric 1 section presents the Selectric 1 line of products. Th images and titles will be clickable.-->
-            <section class="Selectric 1">
+            <section class="Selectric-1">
                 <h3>The Selectric I</h3>
             <div>
                 <img src="./img/Sel1_721.png" alt="Selectric 1 - Model 721 - Sage Green">
@@ -83,31 +92,6 @@
                 <img src="./img/Sel1_Composer.png" alt="Selectric 1 - Composer - Gray with dials">
                 <p>1966</p>
                 <p>Selectri I - Composer</p>
-                <p>$4,400</p>
-            </div>
-            </section>
-
-            <!--The selectric 2 section presents the Selectric 2 line of products. Th images and titles will be clickable.-->
-            <section class="Selectric 2">
-                <h4>The Selectric II</h4>
-            <div>
-                <img src="./img/Sel2_873.png" alt="Selectric 2 - Model 873 - Blue">
-                <p>1971</p>
-                <p>Selectri II - Model 873</p>
-                <p>$560</p>
-            </div>
-
-             <div>
-                <img src="./img/Sel2_Corrective.png" alt="Selectric 2 - Corrective - Tan">
-                <p>1973</p>
-                <p>Selectri II - Model Corrective</p>
-                <p>$1,046</p>
-            </div>
-
-            <div>
-                <img src="./img/Sel2_Bilingual.png" alt="Selectric 2 - Bilingual (Arabic) - Forest Green">
-                <p>1971</p>
-                <p>Selectri II - Bilingual (Arabic)</p>
                 <p>$4,400</p>
             </div>
             </section>

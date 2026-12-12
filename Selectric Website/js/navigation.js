@@ -1,27 +1,32 @@
-class header extends HTMLElement {
-    connectedCallback() {
-        thus.innerHTML = `
-         <header>
-            <div>
-               <!--this dic contains the header's logo-->
-                <a href="index.html">
-                    <img src="./img/IBM_Logo.png" alt="Header_Logo">
-                </a>
-            </div>
-            <nav>
-                <!--the nav contains the menu, which contains the tabs that will lead to different pages in the website-->
-                <menu>
-                    <li><a href = "" target="_blank"> Shop </a></li>
-                    <li><a href = "" target="_blank"> About Us </a></li>
-                    <li><a href = "" target="_blank"> Contact </a></li>
-                </menu>
-            </nav>
-        </header>
-        `;}
+const header = document.querySelector("header");
+
+const Shadowbtn = document.getElementById("Shdw-btn");
+
+Shadowbtn.addEventListener("click", function(e) {
+
+});
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 50) {
+        header.classList.add("show");
+    } else {
+        header.classList.remove("show");
     }
 
-    const Shadowbtn = document.getElementById("Shdw-btn");
-    
-    Shadowbtn.addEventListener("click", function(e) {   
-        
-    });
+});
+
+const shopBtn = document.getElementById("shopBtn");
+const shopDropdown = document.getElementById("shopDropdown");
+
+shopBtn.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    shopDropdown.classList.toggle("active");
+});
+
+document.addEventListener("click", function(e) {
+    if (!shopBtn.contains(e.target) && !shopDropdown.contains(e.target)) {
+        shopDropdown.classList.remove("active");
+    }
+});
