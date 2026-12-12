@@ -8,6 +8,7 @@
         <meta name="description" content="The Selectric is the most revolutionary electric typewriter in history. With its spinning and bobbing mechanism, it will improve the productivity of any typist.">
         <meta name ="robots" content="noindex, nofollow">
         <title>The Selectric by IBM</title>
+        <script src="../Selectric Website/js/navigation.js" defer></script>
         <link rel="stylesheet" href="./css/style.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,9 +26,15 @@
             <nav>
                 <!--the nav contains the menu, which contains the tabs that will lead to different pages in the website-->
                 <menu>
-                    <li><a href = "" target="_blank"> Shop </a></li>
-                    <li><a href = "" target="_blank"> About Us </a></li>
-                    <li><a href = "" target="_blank"> Contact </a></li>
+                    <li class="Shop DropDown">
+                        <a href = "#" class="dropbtn"> Shop </a>
+                    <ul class="dropdown-content">
+                        <li><a href = "#" target=""> The Selectric I </a></li>
+                        <li><a href = "#" target="_blank"> The Selectric II </a></li>
+                    </ul>
+                    </li>
+                    <li><a href = "about.html"> About Us </a></li>
+                    <li><a href = "contact.html" target="_blank"> Contact </a></li>
                 </menu>
             </nav>
         </header>
@@ -42,8 +49,8 @@
                     <h1><mark> We're </mark>
                         <mark> Your </mark> 
                         <mark> Type </mark></h1>
-                    <p> Someday all typewriters will work like this. </p>
-                    <p>LEARN MORE</p>
+                    <p> Someday all typewriters <br>  will work like this. </p>
+                    <button id="Shdw-btn" type="button">LEARN MORE</button>
                 </div>
             </section>
             <!-- The Intro section contain an introductory text about the product, and a slogan-->

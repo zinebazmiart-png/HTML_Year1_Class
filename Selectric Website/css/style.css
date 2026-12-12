@@ -28,6 +28,9 @@ header {
     src: url("../fonts/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf") format("truetype");
 }
 
+
+
+
 @font-face{
     font-family: "Titles";
     src: url("../fonts/TT\ Ramillas\ Trial\ Medium.ttf") format("truetype");
@@ -40,7 +43,7 @@ header {
 header{
     height: 100px;
     padding: 5px 5%;
-    background-color: #f4f4f4;
+    background-color: rgba(242, 242, 242, 0.98);
     position: sticky;
     top: 0;                   
     z-index: 1000;
@@ -80,7 +83,7 @@ header > nav > menu > li {
     text-decoration: none;
     color: inherit;
     padding: 0 25px;
-    padding-bottom: 4%;
+    padding-bottom: 3%;
     text-decoration: none;
 }
 header > nav > menu > li > a {
@@ -91,6 +94,10 @@ header > nav > menu > li > a {
 }
 
 
+
+
+
+
 .hero-section {
     padding: 0;
     margin: 0;
@@ -99,8 +106,8 @@ header > nav > menu > li > a {
     align-items: center;
     background-color: #0f0f0f;
     width: 100%;
-    min-height: 80vh;
-    max-height: 83vh;
+    min-height: 100vh;
+    max-height: 120vh;
 }
 
 .hero-section .hero-text {
@@ -108,7 +115,7 @@ header > nav > menu > li > a {
     padding-left: 5%;
     box-sizing: border-box;
     background-color: transparent;
-    
+    transform: translate(-1vmin, -10vmin);
 
 }
 
@@ -130,46 +137,20 @@ header > nav > menu > li > a {
 
 /* We're */
 .hero-section h1 mark:nth-child(1) {
-    font-size: 6rem;
+    font-size: 8rem;
 }
 
 /* Your */
 .hero-section h1 mark:nth-child(2) {
-    font-size: 3rem;
+    font-size: 4rem;
+    font-style: italic;
 }
 
 /* Type */
 .hero-section h1 mark:nth-child(3) {
     display: block;
-    font-size: 6rem;
+    font-size: 10rem;
     margin-left: 25%;
-}
-
-
-.hero-text p {
-    color: #f1e7e7;
-    font-family: "Typewriter";
-    font-size: 1.5rem;
-    background-color: transparent;
-    text-wrap: wrap;
-
-}
-
-.hero-text p p {
-    color: #f1e7e7;
-    font-family: "mini subs";
-    font-size: 1.5rem;
-    background-color: transparent;
-}
-
-
-.hero-section .hero-image {
-    padding-bottom:0;
-    width: 50%;
-    height: 100vh;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
 }
 
 .hero-section .hero-image img {
@@ -177,10 +158,59 @@ header > nav > menu > li > a {
     padding-bottom:0;
     margin:0;
     width: 120%;
-    height: 120%;
+    height: 125%;
     object-fit: contain;
     object-position: right;
     display: block;
-    transform: translate(10vmin, 8vmin);
+    transform: translate(6vmin, -3vmin);
 }
+
+.hero-section .hero-image {
+    padding-bottom: 5vh;
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-section #Shdw-btn{
+    width: 200px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #f1e7e7;;
+    background-color: transparent;
+    cursor: pointer;
+    margin: 20px;
+    height: 55px;
+    text-align:center;
+    border: 1px solid #f1e7e7;
+    background-size: 300% 100%;
+    border-radius: 50px;
+    transform: translate(18vmin, 2vmin);
+}
+
+
+
+
+.hero-text p {
+    color: #f1e7e7; 
+    font-family: "Typewriter";
+    font-size: 1.5rem;
+    background-color: transparent;
+    text-wrap: wrap;
+    text-align: center; 
+    max-width: 400px;   
+    margin: 5% 10%; 
+
+}
+
+.hero-text p:nth-child(3) {
+    color: #f1e7e7;
+    font-family: "Titles Italic";
+    font-size: 1.5rem;
+    background-color: transparent;
+}
+
+
 
