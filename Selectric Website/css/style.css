@@ -607,7 +607,7 @@ header > nav > menu > li > a {
     font-family: "Typewriter";
     background-color: transparent;
     padding-right: 5px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     line-height: 1.1;
 }
 .Newsletter h6 mark{
@@ -652,7 +652,44 @@ header > nav > menu > li > a {
     width: 100%;
 }
 
+.Newsletter input {
+    width: 320px;
+    max-width: 80%;
+    padding: 14px 18px;
+    border: 1px solid #282a29;
+    border-radius: 25px;
+    background-color: #eeeeec;
+    font-family: "mini subs";
+    font-size: 1em;
+    outline: none;
+    box-sizing: border-box;
+}
 
+.Newsletter input:focus {
+    border: 2px solid #282a29;
+}
+
+.Newsletter input::placeholder {
+    font-family: "mini subs";
+    color: #777;
+}
+
+.Newsletter button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background-color: #282a29;
+    color: #eeeeec;
+    font-family: "Typewriter";
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.Newsletter button:hover {
+    background-color: #d03431;
+    color: #eeeeec;
+}
 
 
 
