@@ -36,6 +36,10 @@ header {
     font-family: "Titles";
     src: url("../fonts/TT\ Ramillas\ Trial\ Medium.ttf") format("truetype");
 }
+@font-face{
+    font-family: "Titles Light";
+    src: url("../fonts/TT\ Ramillas\ Trial\ ExtraLight.ttf") format("truetype");
+}
 
 @font-face{
     font-family: "Titles Italic";
@@ -48,13 +52,18 @@ header {
 header{
     height: 70px;
     padding: 5px 5%;
-    width: 90%;
+    width: 87%;
     background-color: rgba(242, 242, 242, 0.95);
     position: fixed;
     margin:20px;
     border-radius: 200px;
-    box-shadow: 0px 0px 25px;    top: 10px;                   
+    box-shadow: 0px 0px 25px;    
+    top: 10px;                   
     z-index: 1000;
+
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
 
     transform: translateY(-200%) !important;
     transition: transform 0.5s ease;
@@ -68,27 +77,32 @@ header.show {
 header > div {
     width: auto;
     align-items: center;
-    float: left;
 }
 
 header > div > a > img{
-    display: flex;
-    align-items: center;
+    display: block;
     height: 60px;
     width: auto;
+}
+
+header > nav {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-left: 10%;
 }
 
 header > nav > menu {
     color: #282a29;
     font-family: "Titles";
     display: flex;
-
-    justify-content: right;
+    justify-content: flex-end;
     align-items: center;
     list-style: none;
-    height: 14.5vh;
     padding: 0;
     margin: 0;
+    height: 100%;
+
 
 }
 
@@ -96,10 +110,9 @@ header > nav > menu > li {
     color: #282a29;
     font-size: 1.5rem;
     font-weight: -10;
-    float: left;
-    text-decoration: none;
     color: inherit;
-    padding: 0 25px;
+    padding: 0 15px;
+    margin: 0;
     text-decoration: none;
 }
 header > nav > menu > li > a {
@@ -177,7 +190,7 @@ header > nav > menu > li > a {
     object-fit: contain;
     object-position: right;
     display: block;
-    transform: translate(0vmin, 7vmin);
+    transform: translate(0vmin, 15vmin);
 }
 
 .hero-section .hero-image {
@@ -240,7 +253,7 @@ header > nav > menu > li > a {
 .dropdown-content {
     display: none;
     position: absolute;
-    top: 120%;
+    top: 190%;
     left: 0;
 
     min-width: 180px;
@@ -257,7 +270,7 @@ header > nav > menu > li > a {
 
 /* Dropdown links */
 .dropdown-content li a {
-    top: 10;
+    top:15px;
     display: block;
     padding: 13px 18px;
     color: #0f0f0f;
@@ -267,10 +280,118 @@ header > nav > menu > li > a {
 
 /* Hover effect */
 .dropdown-content li a:hover {
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: rgba(100, 100, 100, 0.5);
 }
 
 /* Display dropdown on hover or keyboard focus */
 .dropdown-content.active{
     display: block;
+}
+
+
+/* Intro container */
+.Intro-Container {
+    padding-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2%;
+    margin: 5%;
+}
+
+/* Left card */
+.Intro-Left {
+    width: 48%;
+    height: auto; 
+    min-height: 300px;
+    background-color: #eeeeec;
+    border-radius: 20px;
+    padding: 3%;
+    box-sizing: border-box;
+}
+
+/* Left card content */
+/* The best thing that’s happened to typing since  */
+
+.Intro-Left div {
+
+    font-size: 3rem;
+    font-family: "Titles Light";
+    display: flex;    
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 100%;
+    width: auto;
+    max-width:30vw;
+    padding-bottom:0%;
+    padding-top: 7.2%;
+    padding-left: 8%;
+
+}
+/*electricity.*/
+.Intro-Left div mark{
+    font-size: 5rem;
+    font-style: italic;
+    font-family: "Titles";
+    background-color: transparent;
+}
+
+
+.Intro-Left img {
+    width: 110%;
+    height: auto;
+    padding: 0%;
+    object-fit: contain;
+}
+
+.Intro-Left h2 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* Right card */
+.Intro-Right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48%;
+    background-color: #282a29;
+    color: white;
+    border-radius: 20px;
+    padding: 4%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Right card paragraphs */
+.Intro-Right p {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+
+
+/*FOR RESPONSIVENESS*/
+@media screen and (max-width: 768px) {
+
+    header {
+        width: auto;
+        left: 10px;
+        right: 10px;
+        margin: 0;
+        padding: 5px 15px;
+    }
+
+    header > div > a > img {
+        height: 45px;
+    }
+
+    header > nav > menu > li {
+        font-size: 1rem;
+        padding: 0 8px;
+    }
+
+
 }
