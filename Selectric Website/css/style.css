@@ -692,7 +692,46 @@ header > nav > menu > li > a {
 }
 
 
+/*ABOUT PAGE*/
+.About-Section h1{
+    text-align: center;
+    font-family: "Titles";
+    font-size: 4em;
+    margin: 50px 0;
+}
+.About-Section {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    padding: 60px 11%;
+}
 
+.About-Section img {
+    width: 45%;
+    height: 350px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+
+.About-Section:nth-of-type(2) {
+    flex-direction: row-reverse;
+   
+}
+
+
+
+.About-Section h2, .About-Section h3, .About-Section h4{
+    font-family: "Titles";
+    font-size: 2.2em;
+}
+
+.About-Section p{
+    font-family: "mini subs";
+    font-weight: 350;
+    font-size: 1.3em;
+}
 /*FOR RESPONSIVENESS*/
 @media screen and (max-width: 768px) {
 
