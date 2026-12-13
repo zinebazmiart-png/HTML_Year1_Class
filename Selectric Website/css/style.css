@@ -219,6 +219,10 @@ header > nav > menu > li > a {
     transform: translate(18vmin, 2vmin);
 }
 
+#Shdw-btn:hover{
+    color:#282a29;
+    background-color: #eeeeec;
+}
 
 
 
@@ -567,8 +571,48 @@ header > nav > menu > li > a {
 
 
 
+.Footer{
+    display: block;
+    height: 5%;
+    min-height:200px;
+    max-height: 500px;
+    background-color: #eeeeec;
+}
 
+.Footer img{
 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-attachment: fixed;
+    margin: 0;
+}
+.Newsletter{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.5;
+
+}
+
+.Newsletter h6{
+    color:#282a29;
+    font-family: "Titles";
+    font-size: 3em;
+    padding-bottom: 0%;
+}
+.Newsletter h6 mark{
+    background-color: transparent;
+    padding-bottom: 0%;
+}
+
+.Newsletter p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     padding-top: 0%;
+}
 
 
 

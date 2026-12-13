@@ -16,9 +16,22 @@ fetch("./header.html")
             }
         });
 
-        shopBtn.addEventListener("click", function(e) {
+            shopBtn.addEventListener("mouseenter", function(e) {
             e.preventDefault();
+
             shopDropdown.classList.toggle("active");
         });
 
-    });
+        document.addEventListener("click", function(e) {
+            if (!shopBtn.contains(e.target) && !shopDropdown.contains(e.target)) {
+                shopDropdown.classList.remove("active");
+            }
+        });
+        document.addEventListener("mouseleave", function(e) {
+            if (!shopBtn.contains(e.target) && !shopDropdown.contains(e.target)) {
+                shopDropdown.classList.remove("active");
+            }
+        });
+        });
+
+    
