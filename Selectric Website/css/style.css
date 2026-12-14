@@ -1,16 +1,18 @@
-
 /* Padding and Margins for main page*/
+/* Remove default page spacing and make the document fill the viewport */
 html, body {
     margin: 0;
     padding: 0;
     width: 100%;
 }
 
+/* Keep the main content aligned with the page edges */
 main {
     margin: 0;
     padding: 0;
 }
 
+/* Base navigation bar layout and appearance */
 header {
     margin: 0;
 }
@@ -74,17 +76,20 @@ header.show {
     transform: translateY(0) !important;
 }
 
+/* Align the logo container within the navigation bar */
 header > div {
     width: auto;
     align-items: center;
 }
 
+/* Set the logo dimensions */
 header > div > a > img{
     display: block;
     height: 60px;
     width: auto;
 }
 
+/* Position the navigation links */
 header > nav {
     display: flex;
     align-items: center;
@@ -92,6 +97,7 @@ header > nav {
     margin-left: 10%;
 }
 
+/* Arrange the navigation menu items horizontally */
 header > nav > menu {
     color: #282a29;
     font-family: "Titles";
@@ -105,10 +111,12 @@ header > nav > menu {
 
 
 }
+/* Change the navigation link colour on hover */
 header > nav > menu> li:hover {
     color:#d03431
 }
 
+/* Style each navigation menu item */
 header > nav > menu > li {
     color: #282a29;
     font-size: 1.5rem;
@@ -118,6 +126,7 @@ header > nav > menu > li {
     margin: 0;
     text-decoration: none;
 }
+/* Remove link underlines and inherit the menu text colour */
 header > nav > menu > li > a {
 
     text-decoration: none;
@@ -130,6 +139,7 @@ header > nav > menu > li > a {
 
 
 
+/* Homepage hero section layout and background */
 .hero-section {
     padding: 0;
     margin: 0;
@@ -141,6 +151,7 @@ header > nav > menu > li > a {
 
 }
 
+/* Position and size the text portion of the hero */
 .hero-section .hero-text {
     width: 50%;
     padding-left: 5%;
@@ -150,6 +161,7 @@ header > nav > menu > li > a {
 
 }
 
+/* Main homepage hero heading */
 .hero-section h1 {
     color: #f1e7e7;
     font-family: "Titles Italic";
@@ -184,6 +196,7 @@ header > nav > menu > li > a {
     margin-left: 25%;
 }
 
+/* Size and position the hero image */
 .hero-section .hero-image img {
     padding-right: 0;
     padding-bottom:0;
@@ -196,6 +209,7 @@ header > nav > menu > li > a {
     transform: translate(0vmin, 15vmin);
 }
 
+/* Container for the homepage hero image */
 .hero-section .hero-image {
     padding-bottom: 5vh;
     width: 50%;
@@ -205,6 +219,7 @@ header > nav > menu > li > a {
     align-items: center;
 }
 
+/* Style the call-to-action button in the hero */
 .hero-section #Shdw-btn{
     width: 200px;
     font-size: 16px;
@@ -222,6 +237,7 @@ header > nav > menu > li > a {
     transform: translate(18vmin, 2vmin);
 }
 
+/* Hover appearance for the hero button */
 #Shdw-btn:hover{
     color:#282a29;
     background-color: #eeeeec;
@@ -229,6 +245,7 @@ header > nav > menu > li > a {
 
 
 
+/* Supporting text beneath the hero heading */
 .hero-text p {
     color: #f1e7e7; 
     font-family: "Typewriter";
@@ -241,6 +258,7 @@ header > nav > menu > li > a {
 
 }
 
+/* Style the final supporting line in the hero text */
 .hero-text p:nth-child(3) {
     color: #f1e7e7;
     font-family: "Titles Italic";
@@ -392,16 +410,19 @@ header > nav > menu > li > a {
 }
 
 
+/* Background container for the featured products */
 .Products-Container {
 
     background-color: #f4f4f4;
 }
 
+/* Keep featured product links visually consistent */
 .Selectric-1 a{
     color: inherit;
     text-decoration: none;
 }
 
+/* Three-column layout for featured products */
 .Selectric-1 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -413,6 +434,7 @@ header > nav > menu > li > a {
     border-radius: 10px;
 
 }
+/* Slightly enlarge product images on hover */
 .Selectric-1 img:hover{
     transform: scale(1.03);
 }
@@ -431,6 +453,7 @@ header > nav > menu > li > a {
 }
 
 
+/* Arrange each featured product card vertically */
 .Selectric-1 > div {
     display: flex;
     flex-direction: column;
@@ -439,6 +462,7 @@ header > nav > menu > li > a {
     padding-top: 0%;
 }
 
+/* Set the size and fit of featured product images */
 .Selectric-1 img {
     width: 100%;
     height: 280px;
@@ -479,6 +503,7 @@ header > nav > menu > li > a {
     font-weight: 400;
 }
 
+/* Customer reviews section background and dimensions */
 .Customer_Reviews{
     padding: 0;
     background-color:#282a29 ;
@@ -487,6 +512,7 @@ header > nav > menu > li > a {
     min-height: 700px;
 }
 
+/* Reviews section heading */
 .Customer_Reviews h5{
     grid-column: 1 / -1;
     text-align: left;
@@ -501,6 +527,7 @@ header > nav > menu > li > a {
     margin:0;
 }
 
+/* First paragraph in the customer reviews section */
 .Customer_Reviews p:nth-child(1){
     display: flex;
     font-family: "mini subs";
@@ -513,6 +540,7 @@ header > nav > menu > li > a {
     padding-top: 0%;    
     font-weight:500;
 }
+/* Second paragraph in the customer reviews section */
 .Customer_Reviews p:nth-child(2){
     display: flex;
     font-family: "mini subs";
@@ -521,8 +549,9 @@ header > nav > menu > li > a {
     justify-content: center;
     line-height: 1.4;
 
-         
+
 }
+/* Third paragraph in the customer reviews section */
 .Customer_Reviews p:nth-child(3){
     display: flex;
     font-family: "mini subs";
@@ -533,6 +562,7 @@ header > nav > menu > li > a {
     font-weight:350;
     padding-top: 2%;
 }
+/* Layout for the customer review carousel and its controls */
 .Reviews-Carousel {
     display: flex;
     align-items: center;
@@ -540,6 +570,7 @@ header > nav > menu > li > a {
     gap: 20px;
 }
 
+/* Viewport that hides reviews outside the visible carousel area */
 .Reviews-Window {
     width: 85%;
     height: 85%;
@@ -549,12 +580,14 @@ header > nav > menu > li > a {
 
 }
 
+/* Horizontal track that moves when the review carousel changes */
 .Reviews-Track {
     display: flex;
     transition: transform 0.5s ease;
     gap: 2%;
 }
 
+/* Individual review card appearance and sizing */
 .Reviews-Track > div {
     flex: 0 0 26.5%;
     height: 50vh;
@@ -565,6 +598,7 @@ header > nav > menu > li > a {
 
 }
 
+/* Previous and next controls for the review carousel */
 .review-arrow {
     background: none;
     border: none;
@@ -578,9 +612,7 @@ header > nav > menu > li > a {
 }
 
 
-
-
-
+/* Footer background, positioning, and dimensions */
 .Footer {
     position: relative;
     display: block;
@@ -592,6 +624,7 @@ header > nav > menu > li > a {
     box-shadow:  0 10px 15px rgba(0, 0, 0, 0.5);
 }
 
+/* Position the footer background image behind its content */
 .Footer img {
     position: absolute;
     width: 100%;
@@ -600,8 +633,9 @@ header > nav > menu > li > a {
     top: 0;
     left: 0;
     z-index: 0;
-   
+
 }
+/* Centre the newsletter form content above the background image */
 .Newsletter {
     position: relative;
     z-index: 1;
@@ -612,6 +646,7 @@ header > nav > menu > li > a {
 
 }
 
+/* Newsletter heading typography and spacing */
 .Newsletter h6{
     font-size: 3em;
     display: flex;
@@ -622,8 +657,9 @@ header > nav > menu > li > a {
     padding-right: 5px;
     margin-bottom: 10px;
     line-height: 1.1;
-   
+
 }
+/* Highlighted word in the newsletter heading */
 .Newsletter h6 mark{
     display: flex;
     justify-content: center;
@@ -631,9 +667,10 @@ header > nav > menu > li > a {
     font-family: "Typewriter";
     background-color: transparent;
      margin-left: 12px;
-    
+
 } 
 
+/* Arrange footer policy and information links */
 .Footer-Docs {
     font-family: "mini subs";
     color:#282a29;
@@ -647,6 +684,7 @@ header > nav > menu > li > a {
     gap: 2%;
 }
 
+/* Supporting text below the newsletter heading */
 .Newsletter p{
     font-size: 1.5em;
     font-family:"mini subs";
@@ -657,6 +695,7 @@ header > nav > menu > li > a {
     line-height: 1.4;
 }
 
+/* Stack and centre the newsletter form controls */
 .Newsletter form{
     position: relative;
     z-index: 1;
@@ -667,6 +706,7 @@ header > nav > menu > li > a {
     width: 100%;
 }
 
+/* Newsletter email input appearance */
 .Newsletter input {
     width: 320px;
     max-width: 80%;
@@ -680,15 +720,18 @@ header > nav > menu > li > a {
     box-sizing: border-box;
 }
 
+/* Emphasize the email field while it is selected */
 .Newsletter input:focus {
     border: 2px solid #282a29;
 }
 
+/* Placeholder text styling for the newsletter email field */
 .Newsletter input::placeholder {
     font-family: "mini subs";
     color: #777;
 }
 
+/* Newsletter form submit button */
 .Newsletter button {
     padding: 12px 28px;
     border: none;
@@ -701,6 +744,7 @@ header > nav > menu > li > a {
     transition: background-color 0.3s ease;
 }
 
+/* Hover appearance for the newsletter button */
 .Newsletter button:hover {
     background-color: #d03431;
     color: #eeeeec;
@@ -709,10 +753,12 @@ header > nav > menu > li > a {
 
 /*ABOUT PAGE*/
 
+/* Container for the About page banner */
 .About-Intro {
     position: relative;
 }
 
+/* Banner image dimensions and crop */
 .About-Intro > img {
     width: 100%;
     height: 600px;
@@ -721,6 +767,7 @@ header > nav > menu > li > a {
     padding-bottom: 2%;
 }
 
+/* Dark overlay that keeps the About banner title readable */
 .About-Overlay {
     position: absolute;
     top: 0;
@@ -731,9 +778,10 @@ header > nav > menu > li > a {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+
 }
 
+/* About page banner heading */
 .About-Overlay h1 {
     color: #eeeeec;
     font-family: "Titles";
@@ -742,6 +790,7 @@ header > nav > menu > li > a {
     margin: 0;
 }
 
+/* Layout and spacing for About page content sections */
 .About-Section {
     display: flex;
     align-items: center;
@@ -751,10 +800,12 @@ header > nav > menu > li > a {
     padding-bottom: 3%;
 
 } 
+/* Remove the bottom border from the final About section */
 .About-Section:last-of-type {
     border-bottom: none;
     padding-bottom: 9%;
 }
+/* Image sizing within About page content sections */
 .About-Section img {
     width: 45%;
     height: 350px;
@@ -764,9 +815,10 @@ header > nav > menu > li > a {
 }
 
 
+/* Reverse the image and text order in the second About section */
 .About-Section:nth-of-type(2) {
     flex-direction: row-reverse;
-   
+
 }
 
 .About-Section {
@@ -776,11 +828,13 @@ header > nav > menu > li > a {
     gap: 5%;
     padding: 60px 11%;
 } 
+/* Typography for About page section headings */
 .About-Section h2, .About-Section h3, .About-Section h4{
     font-family: "Titles";
     font-size: 2.2em;
 }
 
+/* Body text styling for About page sections */
 .About-Section p{
     font-family: "mini subs";
     font-weight: 350;
@@ -788,6 +842,7 @@ header > nav > menu > li > a {
 }
 /* CONTACT PAGE */
 
+/* Centre the contact form on the page */
 .Contact-Page {
     min-height: 80vh;
     display: flex;
@@ -797,6 +852,7 @@ header > nav > menu > li > a {
     padding: 8.7% 20px;
 }
 
+/* Dark outer frame around the contact form */
 .Contact-Envelope {
     background-color: #282a29;
     padding: 15px;
@@ -804,28 +860,34 @@ header > nav > menu > li > a {
     max-width: 100%;
 }
 
+/* Light inner area containing the contact form */
 .Contact-Form {
     background-color: #eeeeec;
     padding: 40px;
     text-align: center;
 }
 
+/* Contact form heading */
 .Contact-Form h1 {
     font-family: "Typewriter";
     font-size: 3em;
 }
 
+/* Introductory text in the contact form */
 .Contact-Form p {
     font-family: "mini subs";
     font-size: 1.3em;
 }
 
+/* Place related contact fields side by side */
 .Contact-Details {
     display: flex;
     gap: 15px;
 }
 
+/* Shared styling for contact form fields */
 .Contact-Form input,
+/* Allow the contact message area to resize vertically */
 .Contact-Form textarea {
     width: 100%;
     padding: 15px;
@@ -840,6 +902,7 @@ header > nav > menu > li > a {
     resize: vertical;
 }
 
+/* Contact form submit button */
 .Contact-Form button {
     padding: 12px 30px;
     background-color: #282a29;
@@ -849,15 +912,18 @@ header > nav > menu > li > a {
     cursor: pointer;
     border-radius: 20px;
 }
+/* Hover appearance for the contact form button */
 .Contact-Form button:hover{
     background-color:#d03431; 
 }
 /* SHOP PAGE */
 
+/* Container for the Shop page banner */
 .Shop-Header {
     position: relative;
 }
 
+/* Shop banner image dimensions and crop */
 .Shop-Header img {
     display: block;
     width: 100%;
@@ -865,6 +931,7 @@ header > nav > menu > li > a {
     object-fit: cover;
 }
 
+/* Overlay that places readable text over the Shop banner */
 .Shop-Overlay {
     position: absolute;
     top: 0;
@@ -880,18 +947,21 @@ header > nav > menu > li > a {
     color: #eeeeec;
 }
 
+/* Shop banner heading */
 .Shop-Overlay h1 {
     font-family: "Titles";
     font-size: 6em;
     margin: 0;
 }
 
+/* Supporting text in the Shop banner */
 .Shop-Overlay p {
     font-family: "mini subs";
     font-size: 1.7em;
     margin-top: 15px;
 }
 
+/* Three-column grid for the Shop product cards */
 .Products {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -901,6 +971,7 @@ header > nav > menu > li > a {
     padding: 60px 0;
 }
 
+/* Layout and alignment for an individual Shop product card */
 .Product-Card {
     padding-top: 20%;
     padding-bottom: 20%;
@@ -908,23 +979,27 @@ header > nav > menu > li > a {
     flex-direction: column;
     align-items: flex-start;
     text-align: left;
-    
+
 }
 
+/* Product card image sizing and fit */
 .Product-Card img {
     width: 100%;
     height: 280px;
     object-fit: contain;
     border-radius: 10px;
 }
+/* Slight image enlargement when hovering over a product */
 .Product-Card img:hover {
   transform: scale(1.03);
 }
+/* General text styling within product cards */
 .Product-Card p {
     margin: 6px 0;
     font-family: "mini subs";
 }
 
+/* Year label on each product card */
 .Product-Card p:nth-of-type(1) {
     font-family: "mini subs";
     font-size: 0.9rem;
@@ -932,6 +1007,7 @@ header > nav > menu > li > a {
     padding-bottom: 0.1%;
 }
 
+/* Product name on each product card */
 .Product-Card h2 {
     font-family: "Titles";
     font-size: 1.3rem;
@@ -940,12 +1016,14 @@ header > nav > menu > li > a {
     margin-bottom: 10px;
 }
 
+/* Price label on each product card */
 .Product-Card p:nth-of-type(2) {
     font-size: 1.1rem;
     font-weight: 500;
     margin-top: 0;
 }
 
+/* Remove default link styling from product cards */
 .Product-Card a {
     color: inherit;
     text-decoration: none;
@@ -953,6 +1031,7 @@ header > nav > menu > li > a {
 
 /* SINGLE PRODUCT PAGE */
 
+/* Two-column layout for the reusable product detail page */
 .Single-Product {
     display: grid;
     grid-template-columns: 55% 45%;
@@ -962,10 +1041,12 @@ header > nav > menu > li > a {
     background-color: #eeeeec;
 }
 
+/* Container for the product image gallery */
 .Product-Gallery {
     width: 100%;
 }
 
+/* Product detail image dimensions and fit */
 .Product-Gallery img {
     width: 100%;
     height: 600px;
@@ -973,28 +1054,33 @@ header > nav > menu > li > a {
     display: block;
 }
 
+/* Product details column */
 .Product-Information {
     padding: 40px 20px;
     color: #282a29;
 }
 
+/* Product year label */
 .Product-Information p:first-child {
     font-family: "mini subs";
     font-size: 1em;
 }
 
+/* Product name heading */
 .Product-Information h1 {
     font-family: "Titles";
     font-size: 3em;
     margin: 15px 0;
 }
 
+/* Product price heading */
 .Product-Information h2 {
     font-family: "Typewriter";
     font-size: 1.8em;
     margin: 20px 0;
 }
 
+/* Product description text */
 .Product-Information p {
     font-family: "mini subs";
     font-size: 1.1em;
@@ -1002,20 +1088,24 @@ header > nav > menu > li > a {
 }
 
 /*Image in Single-Products Page*/
+/* Hide gallery slides outside the visible image area */
 .Images-Window {
     width: 100%;
     overflow: hidden;
 }
 
+/* Horizontal image track moved by the product carousel JavaScript */
 .Images-Track {
     display: flex;
     transition: transform 0.4s ease;
 }
 
+/* Each slide takes up the full gallery width */
 .Images-Track > div {
     min-width: 100%;
 }
 
+/* Size and fit each image in the product carousel */
 .Images-Track img {
     width: 100%;
     height: 600px;
@@ -1027,6 +1117,7 @@ header > nav > menu > li > a {
     width: 100%;
 }
 
+/* Shared appearance and positioning for product gallery arrows */
 .Images-arrow {
     position: absolute;
     top: 50%;
@@ -1041,14 +1132,17 @@ header > nav > menu > li > a {
     cursor: pointer;
 }
 
+/* Position the previous-image arrow */
 .Images-arrow.prev {
     left: 10px;
 }
 
+/* Position the next-image arrow */
 .Images-arrow.next {
     right: 10px;
 }
 
+/* Button within the product information section */
 .Product-Information button{
  padding: 12px 30px;
     background-color: #282a29;
@@ -1058,6 +1152,7 @@ header > nav > menu > li > a {
     cursor: pointer;
     border-radius: 20px;
 }
+/* Hover appearance for the product information button */
 .Product-Information button:hover{
     background-color: #d03431;
     color: #eeeeec;
