@@ -906,6 +906,7 @@ header > nav > menu > li > a {
     flex-direction: column;
     align-items: flex-start;
     text-align: left;
+    
 }
 
 .Product-Card img {
@@ -947,6 +948,77 @@ header > nav > menu > li > a {
     color: inherit;
     text-decoration: none;
 }
+
+/* SINGLE PRODUCT PAGE */
+
+.Single-Product {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    gap: 40px;
+    padding: 80px 8%;
+    align-items: start;
+    background-color: #eeeeec;
+}
+
+.Product-Gallery {
+    width: 100%;
+}
+
+.Product-Gallery img {
+    width: 100%;
+    height: 600px;
+    object-fit: contain;
+    display: block;
+}
+
+.Product-Information {
+    padding: 40px 20px;
+    color: #282a29;
+}
+
+.Product-Information p:first-child {
+    font-family: "mini subs";
+    font-size: 1em;
+}
+
+.Product-Information h1 {
+    font-family: "Titles";
+    font-size: 3em;
+    margin: 15px 0;
+}
+
+.Product-Information h2 {
+    font-family: "Typewriter";
+    font-size: 1.8em;
+    margin: 20px 0;
+}
+
+.Product-Information p {
+    font-family: "mini subs";
+    font-size: 1.1em;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .Single-Product {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+        gap: 10px;
+    }
+
+    .Product-Gallery img {
+        height: 400px;
+    }
+
+    .Product-Information {
+        padding: 50px 0;
+    }
+
+    .Product-Information h1 {
+        font-size: 2.2em;
+    }
+}
+
 
 
 /*FOR RESPONSIVENESS*/
