@@ -1286,7 +1286,7 @@ header > nav > menu > li > a {
     header > nav {
         margin-left: 0;
     }
- 
+
     header > nav > menu > li {
         font-size: 0.9rem;
         padding: 0 6px;
@@ -1597,81 +1597,3 @@ header > nav > menu > li > a {
 
 }
 
-
-    /* PRODUCT GRIDS */
-    .Selectric-1,
-    .Products {
-        grid-template-columns: 1fr;
-    }
-
-    .Selectric-1 h3,
-    .Customer_Reviews h5 {
-        font-size: 2.3rem;
-    }
-
-    .Selectric-1 img,
-    .Product-Card img {
-        height: 250px;
-    }
-
-    /* CUSTOMER REVIEWS */
-    .Reviews-Track > div {
-        flex: 0 0 100%;
-        padding: 15px;
-    }
-
-    /* FOOTER */
-    .Newsletter h6 {
-        font-size: 1.6rem;
-    }
-
-    .Newsletter input {
-        width: 100%;
-    }
-
-    /* ABOUT PAGE */
-    .About-Intro > img,
-    .About-Overlay {
-        height: 300px;
-    }
-
-    .About-Overlay h1 {
-        font-size: 2.5em;
-    }
-
-    .About-Section img {
-        height: 220px;
-    }
-
-    /* SHOP PAGE */
-    .Shop-Header img,
-    .Shop-Overlay {
-        height: 300px;
-    }
-
-    .Shop-Overlay h1 {
-        font-size: 2.5em;
-    }
-
-    .Shop-Overlay p {
-        font-size: 1rem;
-    }
-
-    /* CONTACT PAGE */
-    .Contact-Form {
-        padding: 20px 10px;
-    }
-
-    .Contact-Form h1 {
-        font-size: 1.8em;
-    }
-
-    /* SINGLE PRODUCT PAGE */
-    .Product-Gallery img,
-    .Images-Track img {
-        height: 280px;
-    }
-
-    .Product-Information h1 {
-        font-size: 1.8em;
-    }
