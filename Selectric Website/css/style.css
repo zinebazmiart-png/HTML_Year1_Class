@@ -397,6 +397,10 @@ header > nav > menu > li > a {
     background-color: #f4f4f4;
 }
 
+.Selectric-1 a{
+    color: inherit;
+    text-decoration: none;
+}
 
 .Selectric-1 {
     display: grid;
@@ -407,7 +411,9 @@ header > nav > menu > li > a {
     min-height: auto;
     text-align: center;
 }
-
+.Selectric-1 img:hover{
+    transform: scale(1.03);
+}
 .Selectric-1 h3 {
 
     grid-column: 1 / -1;

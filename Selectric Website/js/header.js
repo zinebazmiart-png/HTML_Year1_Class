@@ -5,29 +5,19 @@ fetch("./header.html")
         document.body.insertAdjacentHTML("afterbegin", data);
 
         const header = document.querySelector("header");
+        header.classList.add("show");
         const shopBtn = document.getElementById("shopBtn");
         const shopDropdown = document.getElementById("shopDropdown");
 
-        window.addEventListener("scroll", function() {
-            if (window.scrollY > 50) {
-                header.classList.add("show");
-            } else {
-                header.classList.remove("show");
-            }
+        shopBtn.addEventListener("mouseenter", function() {
+        shopDropdown.classList.add("active");
         });
 
-            shopBtn.addEventListener("mouseenter", function(e) {
-            e.preventDefault();
-
-            shopDropdown.classList.toggle("active");
+        shopDropdown.addEventListener("mouseleave", function() {
+            shopDropdown.classList.remove("active");
         });
 
         document.addEventListener("click", function(e) {
-            if (!shopBtn.contains(e.target) && !shopDropdown.contains(e.target)) {
-                shopDropdown.classList.remove("active");
-            }
-        });
-        document.addEventListener("mouseleave", function(e) {
             if (!shopBtn.contains(e.target) && !shopDropdown.contains(e.target)) {
                 shopDropdown.classList.remove("active");
             }
