@@ -1,3 +1,5 @@
+// Stores the information for each Selectric model, including its name, year, price, images and description.
+
 const products = {
     "721": {
         name: "Selectric I - Model 721",
@@ -36,13 +38,13 @@ const products = {
     }
 };
 
-// Get the product ID from the URL
+// Retrieves the selected product ID from the URL and finds its matching information.
 const params = new URLSearchParams(window.location.search);
 const productID = params.get("product");
 
 const product = products[productID];
 
-// Load product information
+// Displays the selected product's information and images on the page.
 if (product) {
 
     document.getElementById("Product-Year").textContent = product.year;
@@ -66,10 +68,13 @@ if (product) {
     document.title = product.name;
 
 } else {
+
+    // Displays an error message if the requested product cannot be found.
+
     document.querySelector(".Single-Product").textContent = "Product not found.";
 }
 
-// Image carousel
+// Selects the carousel elements and navigation buttons.
 const imagesTrack = document.querySelector(".Images-Track");
 const imageSlides = document.querySelectorAll(".Images-Track > div");
 
@@ -77,6 +82,8 @@ const nextImage = document.querySelector(".Images-arrow.next");
 const prevImage = document.querySelector(".Images-arrow.prev");
 
 let currentImage = 0;
+
+// Displays the selected slide and loops back to the beginning or end when needed.
 
 function showImage(index) {
 
@@ -88,12 +95,18 @@ function showImage(index) {
         currentImage = index;
     }
 
+        // Moves the image track horizontally to display the selected slide.
+
     imagesTrack.style.transform = `translateX(-${currentImage * 100}%)`;
 }
+
+// Moves to the next image when the next button is clicked.
 
 nextImage.addEventListener("click", function () {
     showImage(currentImage + 1);
 });
+
+// Moves to the previous image when the previous button is clicked.
 
 prevImage.addEventListener("click", function () {
     showImage(currentImage - 1);
