@@ -622,6 +622,7 @@ header > nav > menu > li > a {
     padding-right: 5px;
     margin-bottom: 10px;
     line-height: 1.1;
+   
 }
 .Newsletter h6 mark{
     display: flex;
@@ -629,6 +630,7 @@ header > nav > menu > li > a {
     position: relative;
     font-family: "Typewriter";
     background-color: transparent;
+     margin-left: 12px;
     
 } 
 
@@ -999,28 +1001,67 @@ header > nav > menu > li > a {
     line-height: 1.7;
 }
 
-@media (max-width: 768px) {
-    .Single-Product {
-        grid-template-columns: 1fr;
-        padding: 40px 6%;
-        gap: 10px;
-    }
-
-    .Product-Gallery img {
-        height: 400px;
-    }
-
-    .Product-Information {
-        padding: 50px 0;
-    }
-
-    .Product-Information h1 {
-        font-size: 2.2em;
-    }
+/*Image in Single-Products Page*/
+.Images-Window {
+    width: 100%;
+    overflow: hidden;
 }
 
+.Images-Track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
 
+.Images-Track > div {
+    min-width: 100%;
+}
 
+.Images-Track img {
+    width: 100%;
+    height: 600px;
+    object-fit: contain;
+}
+
+.Product-Gallery {
+    position: relative;
+    width: 100%;
+}
+
+.Images-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    background-color: #eeeeec;
+    color: #282a29;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.Images-arrow.prev {
+    left: 10px;
+}
+
+.Images-arrow.next {
+    right: 10px;
+}
+
+.Product-Information button{
+ padding: 12px 30px;
+    background-color: #282a29;
+    color: #eeeeec;
+    border: none;
+    font-family: "Typewriter";
+    cursor: pointer;
+    border-radius: 20px;
+}
+.Product-Information button:hover{
+    background-color: #d03431;
+    color: #eeeeec;
+}
 /*FOR RESPONSIVENESS*/
 @media screen and (max-width: 768px) {
 
@@ -1042,4 +1083,25 @@ header > nav > menu > li > a {
     }
 
 
+}
+
+
+@media (max-width: 768px) {
+    .Single-Product {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+        gap: 10px;
+    }
+
+    .Product-Gallery img {
+        height: 400px;
+    }
+
+    .Product-Information {
+        padding: 50px 0;
+    }
+
+    .Product-Information h1 {
+        font-size: 2.2em;
+    }
 }
