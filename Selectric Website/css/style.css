@@ -693,19 +693,53 @@ header > nav > menu > li > a {
 
 
 /*ABOUT PAGE*/
-.About-Section h1{
-    text-align: center;
-    font-family: "Titles";
-    font-size: 4em;
-    margin: 50px 0;
+
+.About-Intro {
+    position: relative;
 }
+
+.About-Intro > img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+    padding-bottom: 2%;
+}
+
+.About-Overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 600px;
+    background-color: rgba(0, 0, 0, 0.50);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.About-Overlay h1 {
+    color: #eeeeec;
+    font-family: "Titles";
+    font-size: 6em;
+    text-align: center;
+    margin: 0;
+}
+
 .About-Section {
     display: flex;
     align-items: center;
-    gap: 5%;
+    gap: 3%;
     padding: 60px 11%;
-}
+    border-bottom: 1px solid #ededed;
+    padding-bottom: 3%;
 
+} 
+.About-Section:last-of-type {
+    border-bottom: none;
+    padding-bottom: 9%;
+}
 .About-Section img {
     width: 45%;
     height: 350px;
@@ -720,8 +754,13 @@ header > nav > menu > li > a {
    
 }
 
-
-
+.About-Section {
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    padding: 60px 11%;
+} 
 .About-Section h2, .About-Section h3, .About-Section h4{
     font-family: "Titles";
     font-size: 2.2em;
@@ -732,6 +771,10 @@ header > nav > menu > li > a {
     font-weight: 350;
     font-size: 1.3em;
 }
+
+
+
+
 /*FOR RESPONSIVENESS*/
 @media screen and (max-width: 768px) {
 
