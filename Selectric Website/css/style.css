@@ -120,7 +120,6 @@ header > nav > menu> li:hover {
 header > nav > menu > li {
     color: #282a29;
     font-size: 1.5rem;
-    font-weight: -10;
     color: inherit;
     padding: 0 15px;
     margin: 0;
@@ -505,6 +504,7 @@ header > nav > menu > li > a {
 
 /* Customer reviews section background and dimensions */
 .Customer_Reviews{
+    font-family: "Titles";
     padding: 0;
     background-color:#282a29 ;
     color:#eeeeec;
@@ -513,7 +513,7 @@ header > nav > menu > li > a {
 }
 
 /* Reviews section heading */
-.Customer_Reviews h5{
+.Customer_Reviews h4{
     grid-column: 1 / -1;
     text-align: left;
     justify-self: start;
@@ -1158,45 +1158,110 @@ header > nav > menu > li > a {
     color: #eeeeec;
 }
 /*FOR RESPONSIVENESS*/
-@media screen and (max-width: 768px) {
+/*Screens up to 1024px*/
 
+@media screen and (max-width: 1024px) {
+
+    /* HEADER */
     header {
-        width: auto;
-        left: 10px;
-        right: 10px;
-        margin: 0;
-        padding: 5px 15px;
+        width: 90%;
+        padding: 5px 3%;
+        margin: 10px;
     }
 
-    header > div > a > img {
-        height: 45px;
+    header > nav {
+        margin-left: 0;
     }
 
     header > nav > menu > li {
-        font-size: 1rem;
-        padding: 0 8px;
+        font-size: 1.2rem;
+        padding: 0 10px;
     }
 
+    /* HOMEPAGE HERO */
+    .hero-section h1 {
+        font-size: 4.5rem;
+    }
 
-}
+    .hero-section h1 mark:nth-child(1) {
+        font-size: 6rem;
+    }
 
+    .hero-section h1 mark:nth-child(2) {
+        font-size: 3.5rem;
+    }
 
-@media (max-width: 768px) {
-    .Single-Product {
-        grid-template-columns: 1fr;
+    .hero-section h1 mark:nth-child(3) {
+        font-size: 7rem;
+    }
+
+    .hero-section .hero-image img {
+        width: 110%;
+        height: auto;
+    }
+
+    .hero-text p {
+        font-size: 1.2rem;
+    }
+
+    /* INTRO SECTION */
+    .Intro-Left h2 {
+        font-size: 2.7rem;
+    }
+
+    .Intro-Left div mark {
+        font-size: 2.4rem;
+    }
+
+    .Intro-Right p {
+        font-size: 1.2rem;
+    }
+
+    /* PRODUCT GRIDS */
+    .Selectric-1 {
+        gap: 20px;
+    }
+
+    .Selectric-1 h3,
+    .Customer_Reviews h5 {
+        font-size: 3rem;
+    }
+
+    .Products {
+        gap: 20px;
+    }
+
+    /* CUSTOMER REVIEWS */
+    .Reviews-Track > div {
+        flex: 0 0 40%;
+        height: auto;
+        min-height: 300px;
+    }
+
+    /* ABOUT PAGE */
+    .About-Section {
         padding: 40px 6%;
-        gap: 10px;
     }
 
-    .Product-Gallery img {
-        height: 400px;
+    .About-Section img {
+        height: 300px;
     }
 
-    .Product-Information {
-        padding: 50px 0;
+    /* SINGLE PRODUCT PAGE */
+    .Single-Product {
+        grid-template-columns: 50% 50%;
+        gap: 20px;
+        padding: 80px 5%;
+    }
+
+    .Product-Gallery img,
+    .Images-Track img {
+        height: 450px;
     }
 
     .Product-Information h1 {
-        font-size: 2.2em;
+        font-size: 2.5em;
     }
+
 }
+
