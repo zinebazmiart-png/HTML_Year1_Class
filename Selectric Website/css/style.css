@@ -105,6 +105,9 @@ header > nav > menu {
 
 
 }
+header > nav > menu> li:hover {
+    color:#d03431
+}
 
 header > nav > menu > li {
     color: #282a29;
@@ -578,6 +581,7 @@ header > nav > menu > li > a {
     height: 500px;
     background-color: #eeeeec;
     overflow: hidden;
+    box-shadow:  0 10px 15px rgba(0, 0, 0, 0.5);
 }
 
 .Footer img {
@@ -588,6 +592,7 @@ header > nav > menu > li > a {
     top: 0;
     left: 0;
     z-index: 0;
+   
 }
 .Newsletter {
     position: relative;
@@ -773,8 +778,73 @@ header > nav > menu > li > a {
 }
 
 
+/*Contact Us Page*/
+.Contact-Page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eeeeec;
+    padding: 60px 20px;
+}
 
+.Contact-Envelope {
+    background-color: #282a29;
+    padding: 15px;
+    width: 650px;
+    max-width: 100%;
+}
 
+.Contact-Form {
+    background-color: #eeeeec;
+    padding: 40px;
+    text-align: center;
+}
+
+.Contact-Form h1 {
+    font-family: "Typewriter";
+    font-size: 3em;
+}
+
+.Contact-Form p {
+    font-family: "mini subs";
+}
+
+.Contact-Details {
+    display: flex;
+    gap: 15px;
+}
+
+.Contact-Form input,
+.Contact-Form textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #282a29;
+    border-radius: 10px;
+    background-color: transparent;
+    font-family: "mini subs";
+}
+
+.Contact-Form textarea {
+    resize: vertical;
+}
+
+.Contact-Form button {
+    padding: 12px 30px;
+    background-color: #282a29;
+    color: #ededed;
+    border: none;
+    border-radius: 20px;
+    font-family: "Typewriter";
+    cursor: pointer;
+}
+
+.Contact-Form button:hover{
+    background-color: #d03431;
+    color:#eeeeec;
+}
 /*FOR RESPONSIVENESS*/
 @media screen and (max-width: 768px) {
 
