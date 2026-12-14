@@ -23,3 +23,22 @@ const products = {
         description: "Typesetting, minus the print shop. The Selectric Composer brings book-style proportional type and a range of fonts and sizes to a familiar Selectric form. A remarkable piece of pre-digital publishing for any studio or collection."
     }
 };
+    const params = new URLSearchParams(window.location.search);
+    const productID = params.get("product");
+
+    const product = products[productID];
+
+    if (product) {
+        document.getElementById("Product-Year").textContent = product.year;
+        document.getElementById("Product-Name").textContent = product.name;
+        document.getElementById("Product-Price").textContent = product.price;
+        document.getElementById("Product-Description").textContent = product.description;
+
+        const mainImage = document.getElementById("Main-Image");
+        mainImage.src = product.image;
+        mainImage.alt = product.name;
+
+        document.title = product.name;
+    } else {
+        document.querySelector(".Single-Product").textContent = "Product not found.";
+    }
